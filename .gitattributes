@@ -6,3 +6,11 @@ models/water_prediction/water_requirement_model.joblib filter=lfs diff=lfs merge
 *.webp filter=lfs diff=lfs merge=lfs -text
 *.bmp filter=lfs diff=lfs merge=lfs -text
 *.pt filter=lfs diff=lfs merge=lfs -text
+docs/overview.png !filter !diff !merge
+docs/fields-inputs.png !filter !diff !merge
+docs/water-allocation.png !filter !diff !merge
+docs/compare-scenarios.png !filter !diff !merge
+docs/economics.png !filter !diff !merge
+docs/image-analysis.png !filter !diff !merge
+docs/model-evaluation.png !filter !diff !merge
+docs/about-ar.png !filter !diff !merge
