@@ -229,6 +229,10 @@ The sidebar exposes eight tabs. A typical session follows this order: **Fields &
 
 ### Overview
 
+<p align="center">
+  <img src="docs/overview.png" alt="Overview tab" width="100%">
+</p>
+
 Summary of the current scenario.
 
 **KPI cards**
@@ -246,6 +250,10 @@ Summary of the current scenario.
 **Irrigation Sequence:** fields ordered by predicted need per m². Each card shows the crop, area, predicted mm/day, priority tag, allocated litres, start time, and fulfilment percentage.
 
 ### Fields & inputs
+
+<p align="center">
+  <img src="docs/fields-inputs.png" alt="Fields and inputs tab" width="100%">
+</p>
 
 Entry point of the workflow. It collects the scenario and runs the Extra Trees model.
 
@@ -280,6 +288,10 @@ Per-field explanation of the prediction. For each field, the panel lists the inp
 
 ### Water allocation
 
+<p align="center">
+  <img src="docs/water-allocation.png" alt="Water allocation tab" width="100%">
+</p>
+
 Distributes a supply across the fields using the priority-based method (weighted progressive filling).
 
 **Supply selector**
@@ -299,6 +311,10 @@ Distributes a supply across the fields using the priority-based method (weighted
 - **Download plan (CSV):** exports the plan.
 
 ### Compare scenarios
+
+<p align="center">
+  <img src="docs/compare-scenarios.png" alt="Compare scenarios tab" width="100%">
+</p>
 
 Runs the **priority-based** and **uniform split** methods on the same supply for each of the three predefined scenarios (Full, Normal, Drought).
 
@@ -324,6 +340,10 @@ Runs the **priority-based** and **uniform split** methods on the same supply for
 
 ### Economics
 
+<p align="center">
+  <img src="docs/economics.png" alt="Economics tab" width="100%">
+</p>
+
 Cost readiness check and allocation summary.
 
 - **KPI cards:** required water, available water, priority allocation (weighted progressive filling), and traditional allocation (uniform irrigation depth).
@@ -333,6 +353,10 @@ Cost readiness check and allocation summary.
 Both methods use the same available water budget. The page does not estimate yield, revenue, profit, or pumping cost.
 
 ### Image analysis
+
+<p align="center">
+  <img src="docs/image-analysis.png" alt="Image analysis tab" width="100%">
+</p>
 
 Fresh / rotten fruit detection with the YOLO11n model.
 
@@ -346,6 +370,10 @@ Fresh / rotten fruit detection with the YOLO11n model.
 The model does not measure crop water stress, and its result is not used in the water allocation.
 
 ### Model evaluation
+
+<p align="center">
+  <img src="docs/model-evaluation.png" alt="Model evaluation tab" width="100%">
+</p>
 
 Two sub-tabs: **Water Requirement Model** and **Image Model**.
 
@@ -374,6 +402,10 @@ Documentation page inside the app, available in both languages.
 | Next steps | Field validation against measurements and weather stations, and planned extensions |
 
 ### Arabic support
+
+<p align="center">
+  <img src="docs/about-ar.png" alt="About tab in Arabic (right-to-left layout)" width="100%">
+</p>
 
 The dashboard is fully localized in Arabic, not only the labels. Switching to **العربية** with the language toggle:
 
@@ -468,7 +500,10 @@ ai-water-allocation/
 │   └── processed/
 │       └── irrigation/
 ├── docs/
-│   └── datasets/
+│   ├── datasets/
+│   ├── Documentation.pdf
+│   ├── Infographic.png
+│   └── *.png                  (dashboard screenshots used in this README)
 ├── models/
 │   ├── computer_vision/
 │   │   └── best.pt
